@@ -58,6 +58,13 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>
+    // Нова версия: взима файловете наново, без запазените копия, и презарежда.
+    async function popatnoReload(){
+      try{await Promise.all(["index.html","flutter_bootstrap.js","main.dart.js","ocr/ocr.js","assets/AssetManifest.bin.json","assets/FontManifest.json","assets/assets/places.txt","assets/assets/roads.bin"].map(f=>fetch(f,{cache:"reload"}).then(r=>r.arrayBuffer())))}catch(e){}
+      location.reload();
+    }
+  </script>
   <script src="ocr/ocr.js" defer></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
