@@ -1,0 +1,20 @@
+name: Цени на горивата
+on:
+  schedule:
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ceni:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node ceni.js
+      - run: |
+          git diff --quiet ceni.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Нови цени на горивата" ceni.json
+          git push
