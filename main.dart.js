@@ -144592,7 +144592,7 @@ r=A.bz(r,".",",")
 q=B.c.au(m.ay.f,2)
 n.push(new A.d7(A.b([new A.eD("\u0411\u0435\u043d\u0437\u0438\u043d",l+" \u20ac/\u043b",!1,p),new A.eD("\u0414\u0438\u0437\u0435\u043b",s+" \u20ac/\u043b",!1,p),new A.eD("\u0413\u0430\u0437",r+" \u20ac/\u043b",!1,p),new A.eD("\u0422\u043e\u043a (\u0437\u0430\u0440\u044f\u0434\u043d\u0438 \u0441\u0442\u0430\u043d\u0446\u0438\u0438)",A.bz(q,".",",")+" \u20ac/kWh",!1,p),A.a3("\u0413\u043e\u0440\u0438\u0432\u0430\u0442\u0430: \u0441\u0440\u0435\u0434\u043d\u0438 \u0446\u0435\u043d\u0438 \u0437\u0430 \u0411\u044a\u043b\u0433\u0430\u0440\u0438\u044f \u043e\u0442 \u0415\u0432\u0440\u043e\u043f\u0435\u0439\u0441\u043a\u0430\u0442\u0430 \u043a\u043e\u043c\u0438\u0441\u0438\u044f \u043a\u044a\u043c "+A.zd(m.ay.a)+". \u041e\u0431\u043d\u043e\u0432\u044f\u0432\u0430\u0442 \u0441\u0435, \u043a\u043e\u0433\u0430\u0442\u043e \u0438\u043c\u0430 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442. \u0422\u043e\u043a\u044a\u0442 \u0435 \u043f\u0440\u0438\u0431\u043b\u0438\u0437\u0438\u0442\u0435\u043b\u043d\u0430 \u0446\u0435\u043d\u0430 \u043a\u044a\u043c "+A.zd(m.ay.b)+".",p,p,p,A.cj(p,p,A.B(a).cy,p,p,p,p,p,p,p,p,14,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),A.l_(!1,B.aB1,p,p,p,p,p,p,p,new A.aEk(a),p,p)],o),"\u0426\u0435\u043d\u0438 \u043d\u0430 \u0433\u043e\u0440\u0438\u0432\u0430\u0442\u0430",p,p))
 n.push(new A.d7(A.b([B.aC7,A.l_(!1,B.aBe,p,p,p,p,p,p,p,new A.aEl(a),p,p)],o),"\u0417\u0430 \u043f\u0440\u043e\u0431\u0430\u0442\u0430",p,p))
-n.push(A.ft(A.a3("\u041f\u043e\u043f\u044a\u0442\u043d\u043e 0.6.0 \xb7 \u043a\u0430\u0440\u0442\u0438 \u0438 \u043f\u044a\u0442\u0438\u0449\u0430 \xa9 OpenStreetMap, OSRM \xb7 \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438 \u043c\u0435\u0441\u0442\u0430: \u041d\u0421\u0418, \u0423\u0438\u043a\u0438\u0434\u0430\u043d\u043d\u0438",p,p,p,A.cj(p,p,A.B(a).cy,p,p,p,p,p,p,p,p,14,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p,p))
+n.push(A.ft(A.a3("\u041f\u043e\u043f\u044a\u0442\u043d\u043e 0.6.1 \xb7 \u043a\u0430\u0440\u0442\u0438 \u0438 \u043f\u044a\u0442\u0438\u0449\u0430 \xa9 OpenStreetMap, OSRM \xb7 \u043d\u0430\u0441\u0435\u043b\u0435\u043d\u0438 \u043c\u0435\u0441\u0442\u0430: \u041d\u0421\u0418, \u0423\u0438\u043a\u0438\u0434\u0430\u043d\u043d\u0438",p,p,p,A.cj(p,p,A.B(a).cy,p,p,p,p,p,p,p,p,14,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p,p))
 n.push(B.u_)
 n.push(A.ft(A.a3("\u0414\u043d\u0435\u0441: "+A.uo(A.hx()),p,p,p,A.cj(p,p,A.B(a).cy,p,p,p,p,p,p,p,p,14,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p,p))
 return A.hK(n,p,B.bG,p,B.aa,!1)},
@@ -146313,7 +146313,7 @@ A.a7i.prototype={
 L(a){return new A.li($.ba2(),new A.aO9(),null,null,t.Rd)}}
 A.aO9.prototype={
 $3(a,b,c){var s,r=null
-if(b==null||b.b<=17)s=B.aR
+if(b==null||b.b<=18)s=B.aR
 else{s=b.a
 s=new A.b1(B.XG,new A.d7(A.b([B.aBy,A.eY(!1,B.Qh,B.x,r,r,r,r,r,r,new A.aO8(a),r,r)],t.p),"\u0418\u043c\u0430 \u043d\u043e\u0432\u0430 \u0432\u0435\u0440\u0441\u0438\u044f: "+s,B.bf,r),r)}return s},
 $S:816}
@@ -146324,7 +146324,7 @@ A.a2D.prototype={
 L(a){return new A.li($.ba2(),new A.aBw(),this.c,null,t.Rd)}}
 A.aBw.prototype={
 $3(a,b,c){var s,r=null
-if(b!=null)s=!(b.c>17&&b.b>17)
+if(b!=null)s=!(b.c>18&&b.b>18)
 else s=!0
 if(s){c.toString
 s=c}else s=A.jn(r,A.ft(new A.b1(B.x0,A.ct(A.b([B.aBA,B.dn,B.aBX,B.oj,A.eY(!1,B.Qh,B.x,r,r,r,r,r,r,new A.aBv(a),r,r)],t.p),B.N,B.y,B.bb,0,B.S),r),r,r),r)
